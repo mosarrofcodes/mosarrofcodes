@@ -44,3 +44,13 @@ Software Engineer at **[Ruieon Technology](https://ruieon.com)** working on **[E
 ---
 
 *Software Engineer · Dhaka, Bangladesh · B.Sc. CSE @ HSTU · **[royhed.mosarrof1@gmail.com](mailto:royhed.mosarrof1@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/royhed-mosarrof)***
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mosarrofcodes/mosarrofcodes/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mosarrofcodes/mosarrofcodes/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/mosarrofcodes/mosarrofcodes/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
