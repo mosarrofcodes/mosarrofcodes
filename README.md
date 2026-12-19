@@ -21,7 +21,7 @@
 
 **🛒 ClickCart - Full Stack Ecommerce Platform**
 - Developed a robust e-commerce web application focusing on scalable architecture and seamless user experience.
-- 🔗 **[Live Demo](https://clickcart-app.vercel.app/)** | **[Source Code](https://github.com/mosarrofcodes/clickcart-ecommerce.git)**
+- 🔗 **[Live Demo](https://www.clickcarts.me/)** | **[Source Code](https://github.com/mosarrofcodes/clickcart-ecommerce.git)**
 
 **🔍 Student Project Similarity & Plagiarism Checker**
 - Built an analytical system to evaluate student project submissions and detect code/text similarities to prevent plagiarism.
