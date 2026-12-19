@@ -1,84 +1,45 @@
-<h1 align="center">Hi 👋, I'm Royhed Mosarrof</h1>
-<h3 align="center">Computer Science Student | Full Stack Web Developer | Flutter Developer</h3>
+# Royhed Mosarrof
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mosarrofcodes&theme=radical&no-frame=false&column=6" alt="mosarrofcodes" />
-</p>
+**Computer Science Engineer (HSTU) · Full-Stack Web, Native Android & AI Security · Dhaka, Bangladesh**
 
----
+B.Sc. in Computer Science & Engineering student at **Hajee Mohammad Danesh Science and Technology University (HSTU)**, based in **Dhaka, Bangladesh**. I bridge CS fundamentals with production software engineering—building type-safe full-stack web & desktop apps (**Next.js, Express, PostgreSQL/MySQL, Electron**), multi-module native Android apps (**Kotlin, Jetpack Compose, OpenGL ES**), and Explainable AI Intrusion Detection Systems (**Federated CNN-LSTM + SHAP**).
 
-### 🚀 About Me
-
-- 🔭 I’m currently building scalable **Web Applications** and problem-solving tools.
-- 🌱 I’m currently learning advanced **Next.js, Flutter**, and exploring **Cyber Security**, specifically working with **Intrusion Detection Systems (IDS)**.
-- 💬 Ask me about **React, Next.js, Node.js, Express.js, Flutter, Git & GitHub**
-- 📫 How to reach me: **[royhed.mosarrouf1@gmail.com](mailto:royhed.mosarrouf1@gmail.com)**
-- ⚡ Fun fact: **I enjoy bridging theoretical computer science with practical software engineering to build optimized solutions.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/royhed-mosarrof)
+[![Email](https://img.shields.io/badge/royhed.mosarrof1%40gmail.com-10B981?style=flat-square&logo=gmail&logoColor=white)](mailto:royhed.mosarrof1@gmail.com)
+[![ClickCart Live](https://img.shields.io/badge/ClickCart_Live-111827?style=flat-square&logo=vercel&logoColor=white)](https://www.clickcarts.me/)
 
 ---
 
-### 🏆 Featured Projects
+### Selected Engineering Projects
 
-**🛒 ClickCart - Full Stack Ecommerce Platform**
-- Developed a robust e-commerce web application focusing on scalable architecture and seamless user experience.
-- 🔗 **[Live Demo](https://www.clickcarts.me/)** | **[Source Code](https://github.com/mosarrofcodes/clickcart-ecommerce.git)**
-
-**🔍 Student Project Similarity & Plagiarism Checker**
-- Built an analytical system to evaluate student project submissions and detect code/text similarities to prevent plagiarism.
-- Focused on efficient data processing and algorithm implementation.
-- 🔗 **[Source Code](#)**
-
----
-
-### 🤝 Connect with me
-<p align="left">
-  <a href="https://www.linkedin.com/in/royhed-mosarrof" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/royhedmosarrof" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="mailto:royhed.mosarrouf1@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+| Project | Engineering Highlights | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[LumaCam](https://github.com/mosarrofcodes/LumaCam)** | 18-module, 100% on-device native Android camera app with DSLR manual RAW/DNG controls, Night/HDR/Portrait pipelines, 4K GPU video, 3D LUTs & built-in editors. | `Kotlin` `Jetpack Compose` `Camera2` `OpenGL ES 3.0` `OpenCV` `MediaPipe` | [Repo](https://github.com/mosarrofcodes/LumaCam) · [APK Release](https://github.com/mosarrofcodes/LumaCam/releases/latest) |
+| **[ClickCart](https://github.com/mosarrofcodes/clickcart-ecommerce)** | Full-stack e-commerce platform with NextAuth v5 authentication, Zustand cart state, Cloudinary media pipeline, Resend emails, and Jest + Playwright E2E tests. | `Next.js 16` `React 19` `TypeScript` `Prisma` `Zod` `Playwright` | [Live Site](https://www.clickcarts.me/) · [Repo](https://github.com/mosarrofcodes/clickcart-ecommerce) |
+| **[ResumePilot](https://github.com/mosarrofcodes/ResumePilotMaker-Frontend)** | Full-stack web + sandboxed Electron desktop resume builder & analyzer with OS-secured auth tokens, PDF/DOCX parsing, and PDF export. | `React 19` `Vite` `Electron` `Express 5` `MySQL` `JWT` | [Frontend](https://github.com/mosarrofcodes/ResumePilotMaker-Frontend) · [Backend](https://github.com/mosarrofcodes/ResumePilotMaker-backend) |
+| **[Full-Stack Portfolio](https://github.com/mosarrofcodes/portfolio-frontend)** | Decoupled portfolio architecture with separate Express REST API, Prisma on Neon PostgreSQL, Zod validation, HttpOnly JWT admin CRUD, and `⌘K` command palette. | `Next.js` `TypeScript` `Express 5` `PostgreSQL` `Prisma` `Framer Motion` | [Frontend](https://github.com/mosarrofcodes/portfolio-frontend) · [Backend](https://github.com/mosarrofcodes/portfolio-backend) |
+| **[FedXAI-IDS](https://github.com/mosarrofcodes/encryption_test)** | Privacy-preserving IoT Intrusion Detection research combining Federated Learning, CNN-LSTM, Secure Aggregation (`SecAgg`), and SHAP explainability on `CICIoT2023`. | `Python` `TensorFlow/Keras` `Federated Learning` `SHAP` | [Repo](https://github.com/mosarrofcodes/encryption_test) |
 
 ---
 
-### 💻 Languages and Tools
+### Technical Stack
 
-**Languages:**
-<p align="left"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-</p>
-
-**Frontend & Mobile:**
-<p align="left"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/>
-</p>
-
-**Backend & Database:**
-<p align="left"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-</p>
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `JavaScript` · `Kotlin` · `Python` · `C` · `C++` · `Dart` · `SQL` |
+| **Frontend & Desktop** | `Next.js` · `React` · `Tailwind CSS` · `Framer Motion` · `Vite` · `Electron` · `Zustand` |
+| **Backend & Databases** | `Node.js` · `Express.js` · `PostgreSQL` · `MySQL` · `MongoDB` · `Prisma ORM` · `Zod` · `JWT Auth` |
+| **Mobile, Graphics & AI** | `Android (Jetpack Compose, Camera2, Media3)` · `OpenGL ES 3.0` · `OpenCV` · `MediaPipe` · `Flutter` · `SHAP` |
+| **Testing & Tooling** | `Jest` · `Playwright` · `Git & GitHub` · `Linux` · `Gradle` · `Vercel` |
 
 ---
 
-### 📊 GitHub Stats
+### Current Focus
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mosarrofcodes&show_icons=true&theme=radical&hide_border=true" alt="stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mosarrofcodes&theme=radical&hide_border=true" alt="streak" />
-</p>
+- Building scalable, type-safe full-stack web & desktop systems (**Next.js + Express + PostgreSQL/MySQL**).
+- Advancing native Android computational photography & GPU pipelines in **[LumaCam](https://github.com/mosarrofcodes/LumaCam)**.
+- Researching privacy-preserving **Federated Explainable AI** for IoT Intrusion Detection (**FedXAI-IDS**) at **HSTU**.
+
+---
+
+*Open to Software Engineering / Full-Stack / Android roles — Dhaka, Bangladesh · **[royhed.mosarrof1@gmail.com](mailto:royhed.mosarrof1@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/royhed-mosarrof)**.*
