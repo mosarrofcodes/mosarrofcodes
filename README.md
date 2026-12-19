@@ -5,6 +5,7 @@
 Software Engineer at **[Ruieon Technology](https://ruieon.com)** working on **[EduApplify](https://eduapplify.com/en)**—a multi-tenant SaaS admissions workspace built with **Next.js, TypeScript, REST APIs, WebSockets, AWS S3, and Cloudflare**. Outside of work, I build full-stack web & Electron desktop apps and native Android software (**Kotlin, Jetpack Compose, OpenGL ES**), while completing my B.Sc. at **HSTU**.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-royhedmosarrof.vercel.app-10B981?style=flat-square&logo=vercel&logoColor=white)](https://royhedmosarrof.vercel.app/)
+[![Resume](https://img.shields.io/badge/Resume-Download_PDF-2563EB?style=flat-square&logo=readthedocs&logoColor=white)](https://royhedmosarrof.vercel.app/resume.pdf)
 [![Ruieon Technology](https://img.shields.io/badge/Ruieon_Technology-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://ruieon.com)
 [![EduApplify](https://img.shields.io/badge/EduApplify_SaaS-10B981?style=flat-square&logo=nextdotjs&logoColor=white)](https://eduapplify.com/en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/royhed-mosarrof)
@@ -14,7 +15,7 @@ Software Engineer at **[Ruieon Technology](https://ruieon.com)** working on **[E
 
 ### Current Role
 
-- **Software Engineer @ [Ruieon Technology](https://ruieon.com)** — Engineering **[EduApplify](https://eduapplify.com/en)**, a multi-tenant B2B SaaS platform unifying student records, automated document/form generation, portal autofill, real-time partner workspaces (`WebSockets`), `AWS S3` cloud storage, and bilingual `EN / 中文` i18n.
+- **Software Engineer @ [Ruieon Technology](https://ruieon.com)** *(Feb 2025 – Present)* — Engineering **[EduApplify](https://eduapplify.com/en)**, a multi-tenant B2B SaaS platform unifying student records, automated document/form generation, portal autofill, real-time partner workspaces (`WebSockets`), `AWS S3` cloud storage, and bilingual `EN / 中文` i18n.
 
 ---
 
