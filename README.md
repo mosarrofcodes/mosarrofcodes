@@ -4,6 +4,7 @@
 
 Software Engineer at **[Ruieon Technology](https://ruieon.com)** working on **[EduApplify](https://eduapplify.com/en)**—a multi-tenant SaaS admissions workspace built with **Next.js, TypeScript, REST APIs, WebSockets, AWS S3, and Cloudflare**. Outside of work, I build full-stack web & Electron desktop apps and native Android software (**Kotlin, Jetpack Compose, OpenGL ES**), while completing my B.Sc. at **HSTU**.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-royhedmosarrof.vercel.app-10B981?style=flat-square&logo=vercel&logoColor=white)](https://royhedmosarrof.vercel.app/)
 [![Ruieon Technology](https://img.shields.io/badge/Ruieon_Technology-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://ruieon.com)
 [![EduApplify](https://img.shields.io/badge/EduApplify_SaaS-10B981?style=flat-square&logo=nextdotjs&logoColor=white)](https://eduapplify.com/en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/royhed-mosarrof)
@@ -25,7 +26,7 @@ Software Engineer at **[Ruieon Technology](https://ruieon.com)** working on **[E
 | **[LumaCam](https://github.com/mosarrofcodes/LumaCam)** | 18-module, 100% on-device native Android camera app with DSLR manual RAW/DNG controls, Night/HDR/Portrait pipelines, 4K GPU video, 3D LUTs & built-in editors. | `Kotlin` `Jetpack Compose` `Camera2` `OpenGL ES 3.0` `OpenCV` `MediaPipe` | [Repo](https://github.com/mosarrofcodes/LumaCam) · [APK Release](https://github.com/mosarrofcodes/LumaCam/releases/latest) |
 | **[ClickCart](https://github.com/mosarrofcodes/clickcart-ecommerce)** | Full-stack e-commerce platform with NextAuth v5 authentication, Zustand cart state, Cloudinary media pipeline, Resend emails, and Jest + Playwright E2E tests. | `Next.js 16` `React 19` `TypeScript` `Prisma` `Zod` `Playwright` | [Live Site](https://www.clickcarts.me/) · [Repo](https://github.com/mosarrofcodes/clickcart-ecommerce) |
 | **[ResumePilot](https://github.com/mosarrofcodes/ResumePilotMaker-Frontend)** | Full-stack web + sandboxed Electron desktop resume builder & analyzer with OS-secured auth tokens, PDF/DOCX parsing, and PDF export. | `React 19` `Vite` `Electron` `Express 5` `MySQL` `JWT` | [Frontend](https://github.com/mosarrofcodes/ResumePilotMaker-Frontend) · [Backend](https://github.com/mosarrofcodes/ResumePilotMaker-backend) |
-| **[Full-Stack Portfolio](https://github.com/mosarrofcodes/portfolio-frontend)** | Decoupled portfolio platform with separate Express 5 REST API, Prisma on Neon PostgreSQL, Zod validation, HttpOnly JWT admin CRUD, and `⌘K` command palette. | `Next.js` `TypeScript` `Express 5` `PostgreSQL` `Prisma` `Framer Motion` | [Frontend](https://github.com/mosarrofcodes/portfolio-frontend) · [Backend](https://github.com/mosarrofcodes/portfolio-backend) |
+| **[Full-Stack Portfolio](https://github.com/mosarrofcodes/portfolio-frontend)** | Decoupled portfolio platform with separate Express 5 REST API, Prisma on Neon PostgreSQL, Zod validation, HttpOnly JWT admin CRUD, and `⌘K` command palette. | `Next.js` `TypeScript` `Express 5` `PostgreSQL` `Prisma` `Framer Motion` | [Live](https://royhedmosarrof.vercel.app/) · [Frontend](https://github.com/mosarrofcodes/portfolio-frontend) · [Backend](https://github.com/mosarrofcodes/portfolio-backend) |
 
 ---
 
